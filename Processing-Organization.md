@@ -24,5 +24,8 @@ would mean that the x and y camera locations and the roll would be considered fi
 
 While clicking on GCPs in an image is a reasonable approach to solve for the geometry of one initial image, it would be exceedingly tedious to require this for every frame of a movie where the viewing angles vary slowly due to UAV drift.  Instead, we would prefer to use control points that can be automatically found in each frame, for example something that is brighter than its surroundings.  We call these reference points and let the user identify a number of these in the initialization process.  This process is described below.
 
-[User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization/User-Inputs)
-
+1. [User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs)  
+2. [Initialization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Initialization)  
+3. [First Frame Processing](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/First-Frame-Processing)  
+4. [Remaining Frame Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)  
+5. [Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)

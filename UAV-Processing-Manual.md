@@ -2,11 +2,11 @@ Welcome to the UAV-Processing-Codes wiki! This wiki is designed for documentatio
 
 1. [Background](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Background)  
 
-2. [Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data_Organization)  
+2. [Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data-Organization)  
 
-3. [Processing Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing_Organization)  
+3. [Processing Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization)  
 
-4. [Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation_Details)  
+4. [Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details)  
 
 5. [Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA)  
 

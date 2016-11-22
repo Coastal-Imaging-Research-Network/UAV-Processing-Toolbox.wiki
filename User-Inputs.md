@@ -1,15 +1,16 @@
 The following are the required inputs for an analysis.  This example file is from a test work case and has pathnames that are appropriate for CIL conventions rather than some of the demo inputs in the toolbox.
 
-`% Demo input file for UAV processing.
-% The user is responsible for correcting content for each new analysis
+    % Demo input file for UAV processing.
+    % The user is responsible for correcting content for each new analysis
 
-% 1.  paths, names and time stamp info:
-inputs.stationStr = 'Aerielle';  
-inputs.dateVect = [2015 10 08 10+4 57 0];       % date/time of first frame
-inputs.dt = 0.5/(24*3600);           % delta t (s) converted to datenums
-inputs.frameFn = '201510081057AzMovie';            % root of frames folder name
-inputs.gcpFn = '/ftp/pub/Aerielle/2015/cx/281_Oct.08/gcp20151008.mat';
-inputs.instsFn = '/home/holman/ruby/research/UAVTesting/bathyDuck2015/makeInstsShortRuns';            % instrument m-file location
+    % 1.  paths, names and time stamp info:
+    inputs.stationStr = 'Aerielle';  
+    inputs.dateVect = [2015 10 08 10+4 57 0];       % date/time of first frame
+    inputs.dt = 0.5/(24*3600);           % delta t (s) converted to datenums
+    inputs.frameFn = '201510081057AzMovie';            % root of frames folder name
+    inputs.gcpFn = '/ftp/pub/Aerielle/2015/cx/281_Oct.08/gcp20151008.mat';
+    inputs.instsFn = '/home/holman/ruby/research/UAVTesting/bathyDuck2015/makeInstsShortRuns';            
+    % instrument     m-file location
 
 % 2.  Geometry solution Inputs:
 % The six extrinsic variables, the camera location and viewing angles
@@ -46,7 +47,7 @@ inputs = makeUAVPn(inputs);             % make the path to find init-file
 inputs.dn0 = datenum(inputs.dateVect);
 bs = [inputs.xyCam inputs.zCam inputs.azTilt inputs.roll];  % fullvector
 inputs.beta0 = bs(find(~inputs.knownFlags));
-inputs.knowns = bs(find(inputs.knownFlags));`
+inputs.knowns = bs(find(inputs.knownFlags));
 
 
 The inputs are in four categories.

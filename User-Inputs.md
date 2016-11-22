@@ -43,7 +43,7 @@ The following are the required inputs for an analysis.  This example file is fro
     inputs.rectz = 0;                              % rectification z-level
 
     % residual calculations - NO USER INPUT HERE
-    inputs = makeUAVPn(inputs);                                 % make the path to find init-file
+    inputs = makeUAVPn(inputs);        % make the path to find init-file
     inputs.dn0 = datenum(inputs.dateVect);
     bs = [inputs.xyCam inputs.zCam inputs.azTilt inputs.roll];  % fullvector
     inputs.beta0 = bs(find(~inputs.knownFlags));

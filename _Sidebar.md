@@ -1,7 +1,18 @@
 [UAV Processing Manual](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/UAV-Processing-Manual)  
+  
 >[Background](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Background)  
->[Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data-Organization) 
+   
+>[Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data-Organization)  
+  
 >[Processing Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization)  
->[Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details) 
->[Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA) 
+>>[User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs)  
+>>[Initialization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Initialization)  
+>>[First Frame Processing](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/First-Frame-Processing)  
+>>[Remaining Frame Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)  
+>>[Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)  
+  
+>[Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details)  
+  
+>[Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA)  
+  
 >[Appendix B](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixB)   

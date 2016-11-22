@@ -29,5 +29,7 @@ While clicking on GCPs in an image is a reasonable approach to solve for the geo
 2. [Initialization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Initialization)  
 
 3. [First Frame Processing](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/First-Frame-Processing)  
+
 4. [Remaining Frame Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)  
+
 5. [Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)

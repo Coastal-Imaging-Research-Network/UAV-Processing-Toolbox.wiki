@@ -50,7 +50,8 @@ The following are the required inputs for an analysis.  This example file is fro
     inputs.knowns = bs(find(inputs.knownFlags));
 
 
-The inputs are in four categories.
+The inputs are in four categories.  
+
 1.  Paths, names and time stamps.  StationStr is the name of the particular UAV while dateVect is a 1x6 vector of [yyyy mm dd hh mm ss] where the hour is forced to GMT (in this example from Duck, NC, during summer, this is a 4 hour correction), consistent with Argus standards of recording times in GMT (an option you may not want to use).  dt is the frame sampling interval (1/2 second here, expressed as a matlab datenum).  FrameFn is the filename of the folder in which the individual frames are stored.  Our current standard is to append the numbers 1 or 2 to this root to specify the first and second half of split MP4 movies. The user must also specify gcpFn, a gcp file, and instsFn, a file creating the pixel instruments.  Examples are included in Appendices [A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA) and [B](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixB).  
 
 2.  Geometry solution inputs.  This section defines which of the six extrinsic camera parameters [xCam yCam zCam azimuth tilt roll] are known a priori and defines those values as well as initial guesses at the unknown parameters.  In this case xyCam is defined using lat-long measurments from exiftool of the snapshot.  These are then converted to Argus coordinates using ll2Argus (you will need an alternate routine).  For this case, only the roll is assumed to be known (set to value 0°).  The other variables are just initial values for the nonlinear search.  In this case I have guessed that the azimuth and tilt are 0° (looking along the +y axis) and 70° (20° below horizontal).  All angles must be converted to radians (hence the /180*pi). 

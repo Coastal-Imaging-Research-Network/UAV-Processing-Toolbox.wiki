@@ -1,4 +1,4 @@
-# Example gcp file content.
+### Example gcp file content.
 
 This is a .mat file with a vector of gcp structure having the following fields, illustrated by the example below.  
     gcp(3) = 

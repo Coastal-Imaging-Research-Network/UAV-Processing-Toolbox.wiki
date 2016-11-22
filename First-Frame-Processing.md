@@ -13,4 +13,10 @@ NOTES – it is not important that the thresholded shape looks symmetric like th
 
 _Figure 2.  Left) False color blow up of the reference point selected in Figure 1 as the white box.  Right)  Thresholded version of the left panel.  The small white symbol shows the center of mass of the selected pixels, a very accurate measure of the features location that is used for automatic co-registration of later images._  
   
-The final step of the initialization phase is to fill in the pixels of the pixels instruments and display them in a figure as a final check that the collection has come out the way that the user had hoped (Figure 3).  If this is not true the user should terminate with a control-C and adjust accordingly.  At this point, the initial metadata file is saved to disk.
+The final step of the initialization phase is to fill in the pixels of the pixels instruments and display them in a figure as a final check that the collection has come out the way that the user had hoped (Figure 3).  If this is not true the user should terminate with a control-C and adjust accordingly.  At this point, the initial metadata file is saved to disk.  
+
+![Figure 3](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig3.png)  
+  
+_Figure 3.  Sampling array for demo data.  The five alongshore-oriented lines are the vBar arrays while the two cross-shore lines are for runup.  The regular matrix is for cBathy.  The short cross-shore line by the pier is designed to sample a pier leg so that residual vertical motion of the stabilized images can be detected (there is a similar alongshore line offshore that is less clear)._  
+
+

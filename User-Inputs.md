@@ -1,6 +1,6 @@
 The following are the required inputs for an analysis.  This example file is from a test work case and has pathnames that are appropriate for CIL conventions rather than some of the demo inputs in the toolbox.
 
-% Demo input file for UAV processing.
+`% Demo input file for UAV processing.
 % The user is responsible for correcting content for each new analysis
 
 % 1.  paths, names and time stamp info:
@@ -46,7 +46,7 @@ inputs = makeUAVPn(inputs);             % make the path to find init-file
 inputs.dn0 = datenum(inputs.dateVect);
 bs = [inputs.xyCam inputs.zCam inputs.azTilt inputs.roll];  % fullvector
 inputs.beta0 = bs(find(~inputs.knownFlags));
-inputs.knowns = bs(find(inputs.knownFlags));
+inputs.knowns = bs(find(inputs.knownFlags));`
 
 
 The inputs are in four categories.

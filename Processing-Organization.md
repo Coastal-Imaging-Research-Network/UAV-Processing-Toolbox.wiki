@@ -1,8 +1,8 @@
 Data analysis involves two major components, reading in and geolocating each of the N frames, then the creation of image products and the extraction of pixel time series for a number of designed pixel instruments.  The latter step is like Argus sampling.  Because each collect is different from the previous, this requires specification of a number of inputs, described in the next section.  
 
 The analysis uses a number of structures to simplify the variable space.  These include:
-* gcp - ground control points, described in appendix A
-* insts	- pixel instruments, described in appendix B
+* gcp - ground control points, described in [Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA) 
+* insts	- pixel instruments, described in [Appendix B](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixB) 
 * inputs - described below
 * meta	- metadata, built during analysis and saved for the record in cx (appendix C)
 * stack	- temporary stack data structure.  
@@ -24,8 +24,10 @@ would mean that the x and y camera locations and the roll would be considered fi
 
 While clicking on GCPs in an image is a reasonable approach to solve for the geometry of one initial image, it would be exceedingly tedious to require this for every frame of a movie where the viewing angles vary slowly due to UAV drift.  Instead, we would prefer to use control points that can be automatically found in each frame, for example something that is brighter than its surroundings.  We call these reference points and let the user identify a number of these in the initialization process.  This process is described below.
 
-1. [User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs)  
+1. [User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs) 
+ 
 2. [Initialization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Initialization)  
+
 3. [First Frame Processing](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/First-Frame-Processing)  
 4. [Remaining Frame Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)  
 5. [Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)

@@ -1,6 +1,6 @@
 ### Example Instrument Design m-file
 
-Pixel instruments are designed in a function named makeInstsDemo.m, using xyz space.  Below is an example.  Instruments are currently of type line (contiguous, for example a vbar line that can be [processed](http://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/16180/Chickadel_et_al_JGR_2003.pdf?sequence=1) to estimate alongshore current speed ) or matrix (an array of non-contiguous pixels, for example like [cBathy](http://onlinelibrary.wiley.com/doi/10.1002/jgrc.20199/full)).
+Pixel instruments are designed in a function named [makeInstsDemo.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/makeInstsDemo.m), using xyz space.  Below is an example.  Instruments are currently of type line (contiguous, for example a vbar line that can be [processed](http://ir.library.oregonstate.edu/xmlui/bitstream/handle/1957/16180/Chickadel_et_al_JGR_2003.pdf?sequence=1) to estimate alongshore current speed ) or matrix (an array of non-contiguous pixels, for example like [cBathy](http://onlinelibrary.wiley.com/doi/10.1002/jgrc.20199/full)).
 Instruments have fields 
 * type
 * xyz

@@ -1,4 +1,4 @@
-The following are the required inputs for an analysis.  This example file is from a test work case and has pathnames that are appropriate for CIL conventions rather than some of the demo inputs in the toolbox.
+The following are the required inputs for an analysis.  This script is titled [demoInputFile.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/demoInputFile.m) and is from the example case. Updated the file to match your file structure. The file has pathnames that are appropriate for CIL conventions rather than some of the demo inputs in the toolbox.
 
     % Demo input file for UAV processing.
     % The user is responsible for correcting content for each new analysis

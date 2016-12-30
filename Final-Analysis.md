@@ -13,7 +13,7 @@ _Figure 4.  Example runup time stack for y = 600 for the demo run._
 _Figure 5.  Example vBar stack for x = 175 for the demo run.  Currents obviously flow north (down left) on the north side of the pier and to the south (down right) on the south of the pier._  
 
 
-Image products are saved as png’s in cx using standard naming conventions and in matlab format using the routine ‘printAndSaveImageProducts’.  Matlab versions are saved in files with the image type ‘imageProducts.mat’.  These can be loaded and shown using, for example for Figure 6,
+Image products are saved as png’s in cx using standard naming conventions and in matlab format using the routine [printAndSaveImageProducts.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/printAndSaveImageProducts.m).  Matlab versions are saved in files with the image type ‘imageProducts.mat’.  These can be loaded and shown using, for example for Figure 6,
 	`Imagesc(finalImages.x, finalImages.y, finalImages.timex)`
 
 ![Figure 6](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig6.png)  

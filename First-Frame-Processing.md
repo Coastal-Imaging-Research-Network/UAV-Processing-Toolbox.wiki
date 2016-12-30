@@ -19,4 +19,4 @@ The final step of the initialization phase is to fill in the pixels of the pixel
   
 _Figure 3.  Sampling array for demo data.  The five alongshore-oriented lines are the vBar arrays while the two cross-shore lines are for runup.  The regular matrix is for cBathy.  The short cross-shore line by the pier is designed to sample a pier leg so that residual vertical motion of the stabilized images can be detected (there is a similar alongshore line offshore that is less clear)._  
 
-
+Next: [Remaining frame analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)

@@ -1,6 +1,6 @@
 STEP 1) Edit the user inputs for your collection
 
-The following are the required inputs for an analysis.  Edit the inputs in the script titled [demoInputFile.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/demoInputFile.m). It is currently designed to work for the example demo data. The file has path names that are appropriate for CIL conventions rather than some of the demo inputs in the toolbox.
+The following are the required inputs for an analysis.  Edit the inputs in the script titled [demoInputFile.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/demoInputFile.m). It is currently designed to work for the example demo data. 
 
     % Demo input file for UAV processing.
     % The user is responsible for correcting content for each new analysis

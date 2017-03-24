@@ -2,17 +2,17 @@ STEP 3) Select GCPs
 
 If this is the first time processing this video (i.e. there is no pre-existing metadata file in cx), initialization is done by the function [initUAVAnalysis.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/initUAVAnalysis.m), which is called within sampleAerielleVideoDemo.m. All the possible GCPs, their names and locations, are included in the [demoGCPFile.mat](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/demoGCPFile.mat) file.
 
-A) The script will display the first the image. Digitize the GCPs in the image by clicking on each of them in the order as presented my the script. The GCPs that will be used in this Demo are labeled in Figure 1.
+A) The script will display the first the image. Digitize the GCPs in the image by clicking on each of them in the order as presented by the script. The GCPs that will be used in this Demo are labeled in Figure 1.
 
 The code will then solve for the geometry of the first frame. Figure 1 shows the demo example with a good fit (comparing clicked green symbols to red best fit locations). NOTE - the GCPs must be clicked in the right order as denoted in the Matlab command window and their labels in Figure 1.
 
 B) Identify a number of visual reference points that can used to correct wander in the view of subsequent frames. The selection order of these reference points does not matter. 
 
-GCPs are often very small (e.g., Pier1 in the demo list which is a tiny white dot), so are not appropriate for automated recognition. Instead the user should identify a number of features in the image that are brighter than their surroundings (darker reference points could also be implemented later).  
+GCPs are often very small (e.g., Pier1 in the demo list, which is a tiny white dot), so are not appropriate for automated recognition. Instead the user should identify a number of features in the image that are brighter than their surroundings (darker reference points could also be implemented later).  
 
-At least 4 points should be specified for a 6 DOF solution (3 MAY work).  Specifies a small box surrounding the feature by clicking a top-left then a bottom-right location (see example white square in Figure 1).  
+At least 4 points should be specified for a 6 DOF solution (3 MAY work).  The user digitizes a small box surrounding the feature by clicking a top-left then a bottom-right location (see example white square in Figure 1).  
 
-A new window then shows the selected region in false color (left panel, Figure 2) so that the user can specify an intensity level that will separate the bright target from the background, in this case 210 works well.  The right panel then shows the thresholded version, in this case showing only the white parts of the target.  A white symbol shows the center of mass (COM) of the selected area and is used as the center location of the reference point.    
+A new window then shows the selected region in false color (left panel, Figure 2) so that the user can specify an intensity level that will separate the bright target from the background, in this case 210 works well.  The right panel then shows a binary image based on the threshold, in this case showing only the white parts of the target.  A white symbol shows the center of mass (COM) of the selected area and is used as the center location of the reference point.    
 
 
 ![Figure 1](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig1a.png)  

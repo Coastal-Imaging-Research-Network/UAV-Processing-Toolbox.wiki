@@ -10,12 +10,12 @@ B) Identify a number of visual reference points that can used to correct wander 
 
 GCPs are often very small (e.g., Pier1 in the demo list which is a tiny white dot), so are not appropriate for automated recognition. Instead the user should identify a number of features in the image that are brighter than their surroundings (darker reference points could also be implemented later).  
 
-At least 4 points should be specified for a 6 dof solution (3 MAY work).  Specifies a small box surrounding the feature by clicking a top-left then a bottom-right location (see example white square in Figure 1).  
+At least 4 points should be specified for a 6 DOF solution (3 MAY work).  Specifies a small box surrounding the feature by clicking a top-left then a bottom-right location (see example white square in Figure 1).  
 
 A new window then shows the selected region in false color (left panel, Figure 2) so that the user can specify an intensity level that will separate the bright target from the background, in this case 210 works well.  The right panel then shows the thresholded version, in this case showing only the white parts of the target.  A white symbol shows the center of mass (COM) of the selected area and is used as the center location of the reference point.    
 
 
-![Figure 1](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig1.png)  
+![Figure 1](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig1a.png)  
 
 _Figure 1.  First frame of demo video showing the identified gcps (green asterisks show the five locations clicked by the user – gcps [1 2 3 6 7] in inputs.gcpList) and the best fit locations from the fit (red circles).  The first gcp (seaward on the pier) is a tiny white point that is hard to see.  The white square surrounding the bottom gcp indicates the selected sampling region for the automatic reference point search for this target (Figure 2)._  
   

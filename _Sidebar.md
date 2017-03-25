@@ -6,7 +6,7 @@
 
 >[Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data-Organization)  
   
->[Processing Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization)  
+>[File Organization & Processing of Data](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization)  
 >>[User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs)  
 >>[Initialization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Initialization)  
 >>[First Frame Processing](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/First-Frame-Processing)  

@@ -2,7 +2,7 @@
   
 >[Background](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Background)  
    
->[Demo Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details)  
+>[Demo Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Demo-Implementation-Details)  
 
 > [Example Data](http://cil-www.oce.orst.edu/UAVdemoMovies.zip)
 

@@ -1,3 +1,5 @@
+STEP 4) Analyze remaining frames
+
 Analysis of the remaining frames is straight-forward.  Each frame is read in and, if there is no prior geometry from a previous analysis (no pre-existing meta data file was found), a new geometry is found using function [findNewBeta.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/findNewBeta.m).  This automatically finds the reference points and solves for the new geometry, storing the result in a matrix called betas.  It then samples the pixel instruments for this frame using the function [sampleDJIFrame.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/sampleDJIFrame.m).  If image products (timex, etc) have been requested in the inputs, it then collects that data using [buildRectProducts.m](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/buildRectProducts.m).  
 
 Next: [Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)

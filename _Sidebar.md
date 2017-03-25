@@ -5,6 +5,8 @@
 > [Example Data](http://cil-www.oce.orst.edu/UAVdemoMovies.zip)
 
 >[Data Organization](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Data-Organization)  
+
+>[Demo Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details)  
   
 >[File Organization & Processing of Data](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Processing-Organization)  
 >>[1) User Inputs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/User-Inputs)  
@@ -13,7 +15,6 @@
 >>[4) Remaining Frame Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Remaining-Frame-Analysis)  
 >>[5) Final Analysis](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Final-Analysis)  
   
->[Implementation Details](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Implementation-Details)  
   
 >[Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA)  
   

@@ -15,7 +15,7 @@ At least 4 points should be specified for a 6 DOF solution (3 MAY work).  The us
 A new window then shows the selected region in false color (left panel, Figure 2) so that the user can specify an intensity level that will separate the bright target from the background, in this case 210 works well.  The right panel then shows a binary image based on the threshold, in this case showing only the white parts of the target.  A white symbol shows the center of mass (COM) of the selected area and is used as the center location of the reference point.    
 
 
-![Figure 1](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig1.png)  
+![Figure 1](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/blob/master/manual/fig1a.png)  
 
 _Figure 1.  First frame of demo video showing the identified gcps (green asterisks show the five locations clicked by the user – gcps [1 2 3 6 7] in inputs.gcpList) and the best fit locations from the fit (red circles).  The first gcp (seaward on the pier) is a tiny white point that is hard to see.  The white square surrounding the bottom gcp indicates the selected sampling region for the automatic reference point search for this target (Figure 2)._  
   

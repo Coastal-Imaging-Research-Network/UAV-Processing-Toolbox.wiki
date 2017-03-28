@@ -18,4 +18,6 @@
   
 >[Appendix A](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixA)  
   
->[Appendix B](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixB)   
+>[Appendix B](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/AppendixB)  
+
+>[Supporting Routine Docs](https://github.com/Coastal-Imaging-Research-Network/UAV-Processing-Codes/wiki/Supporting-Routine-Docs)  

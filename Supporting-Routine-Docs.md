@@ -11,8 +11,8 @@ Can be loaded and used instead of
 
 in sampleAerielleVideoDemo.m with the commands: 
 
-`load(inputs.lcp_file); % make generic lcp input (name in demoInputFile) 
-meta.globals.lcp = lcp; `
+`load(inputs.lcp_file); % make generic lcp input (name in demoInputFile)`
+`meta.globals.lcp = lcp;`
 
 with the file name being set in demoInputFile: 
 

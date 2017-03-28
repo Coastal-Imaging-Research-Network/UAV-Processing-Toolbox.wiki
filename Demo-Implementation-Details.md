@@ -3,6 +3,8 @@ http://cil-www.coas.oregonstate.edu/UAVdemoMovies.zip.  This zip file should be 
 
 Some routines are listed in the help as being ‘CIL routines’ that are called and are located in a folder called neededCILRoutines.  If you don’t have CIL routines set up, you should either add this folder to your path or just copy the routines to the UAVProcessingCodes folder.  
 
+Further, the creation of the pixel lists for the cBathy and stack data requires the [PIXel Toolbox](https://github.com/Coastal-Imaging-Research-Network/PIXel-Toolbox) to be downloaded and on your Matlab path.
+
 When you run the demo, you will have to click on the gcps shown in Figure 1, going from seaward to shoreward on the pier, then on the south (right), then north (left), checkerboard targets on the dune crest.  All targets are checkerboards, but the seaward one is REALLY hard to see (it is just a tiny white dot).  In choosing the reference points, chose a dune target as the first point with a box size similar to that shown in Figure 1.  Of the four reference points, you can choose three points on the dune but at least one must not be in line with the others (on the pier is the obvious choice).  Click a small surrounding box so there is no chance of getting background breakers in the target search.  Figure 2 in your display will show the video frame by frame along with the found reference points (red) and geometry solution (black circles).  This will allow you to determine if the tracking gets confused.  If you want to see the reference point windows, set inputs.showFoundRefPoints to 1 and they will be displayed in figure window 11, 12 ….
 
 You can change the instruments as much as you want.

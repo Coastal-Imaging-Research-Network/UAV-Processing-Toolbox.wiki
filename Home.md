@@ -1,4 +1,4 @@
-Welcome to the UAV-Processing-Codes wiki!  
+Welcome to the UAV-Processing-Toolbox wiki!  
 
 In this wiki you will find documentation on how to run the UAV Toolbox. Demonstrations are provided in the code repository so you can start running the toolbox right away.
 
